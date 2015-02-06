@@ -1,1 +1,1 @@
-Welcome to the alfresco-localisation-tools wiki!
+See project [README](https://github.com/davidcognite/alfresco-localisation-tools/) for more info.
